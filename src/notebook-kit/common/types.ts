@@ -12,7 +12,8 @@ export const vscode2observable: Record<string, Cell["mode"]> = {
     "dot": "dot",
     "node": "node",
     "python": "python",
-    "typescript": "ts"
+    "typescript": "ts",
+    "typescriptreact": "tsx"
 };
 
 export const observable2vscode: Record<Cell["mode"], string> = {
@@ -27,6 +28,7 @@ export const observable2vscode: Record<Cell["mode"], string> = {
     "node": "node",
     "python": "python",
     "ts": "typescript",
+    "tsx": "typescriptreact",
     "r": "r"
 };
 
