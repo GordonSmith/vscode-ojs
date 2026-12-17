@@ -14,9 +14,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@observablehq/notebook-kit": "^2.9.1"
+    "@observablehq/notebook-kit": "2.12.0"
   },
   "devDependencies": {
-    "rimraf": "6.1.3"
+    "rimraf": "6.1.5"
   }
 }

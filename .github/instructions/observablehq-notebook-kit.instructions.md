@@ -96,6 +96,7 @@ Cell modes map between Observable Kit and VS Code languages via `common/types.ts
 | `node`          | `javascript` (deserialized as `javascript`) |
 | `python`        | `python`         |
 | `ts`            | `typescript`     |
+| `tsx`           | `typescriptreact` |
 | `r`             | `r`              |
 
 ## Conventions for this subsystem
