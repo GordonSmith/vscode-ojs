@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.4.67](https://github.com/GordonSmith/vscode-ojs/compare/observable-js-v0.4.66...observable-js-v0.4.67) (2026-12-17)
+
+
+### Bug Fixes
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#155](https://github.com/GordonSmith/vscode-ojs/issues/155)) ([18dc88f](https://github.com/GordonSmith/vscode-ojs/commit/18dc88ff85dd8486a3bac67708e6a1765469cc30))
+* bump minimatch from 11.0.8 to 11.0.10 ([#156](https://github.com/GordonSmith/vscode-ojs/issues/156)) ([f16c623](https://github.com/GordonSmith/vscode-ojs/commit/f16c6239994133a69d2aef78f271fdb422656948))
+* bump versions (security) ([3fd590a](https://github.com/GordonSmith/vscode-ojs/commit/3fd590abacff6a12ee03093384effc07ca0e6f86))
+
 ## [0.4.66](https://github.com/GordonSmith/vscode-ojs/compare/observable-js-v0.4.65...observable-js-v0.4.66) (2026-11-15)
 
 
