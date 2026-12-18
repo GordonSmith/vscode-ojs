@@ -47,8 +47,8 @@
     "publish": "vsce publish",
     "package": "vsce package -o ./observable-js.vsix",
     "rm-hpcc": "rimraf ./node_modules/@hpcc-js",
-    "update-major": "npx -y npm-check-updates -u",
-    "update": "npx -y npm-check-updates -u -t minor"
+    "update-major": "npx -y npm-check-updates -u && npm --prefix samples/hello-world run update-major",
+    "update": "npx -y npm-check-updates -u -t minor && npm --prefix samples/hello-world run update"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
@@ -64,7 +64,7 @@
     "@types/node": "26.6.12",
     "@types/vscode": "1.102.0",
     "@types/vscode-notebook-renderer": "1.72.4",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vscode/extension-telemetry": "1.5.2",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "4.1.1",
@@ -94,12 +94,12 @@
     "typescript-eslint": "8.76.0",
     "uuid": "14.0.3",
     "vitest": "5.1.2",
-    "glob": "15.0.5",
-    "minimatch": "11.0.13"
+    "glob": "15.0.8",
+    "minimatch": "11.0.18"
   },
   "overrides": {
-    "glob": "15.0.5",
-    "minimatch": "11.0.13"
+    "glob": "15.0.8",
+    "minimatch": "11.0.18"
   },
   "author": {
     "name": "Gordon Smith"
