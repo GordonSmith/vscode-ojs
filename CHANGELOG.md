@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.4.69](https://github.com/GordonSmith/vscode-ojs/compare/observable-js-v0.4.68...observable-js-v0.4.69) (2026-12-18)
+
+
+### Bug Fixes
+
+* update npm-check-updates commands to include sample updates ([d96badb](https://github.com/GordonSmith/vscode-ojs/commit/d96badba3f2522edbadd04d29ae177855b0d7274))
+
 ## [0.4.68](https://github.com/GordonSmith/vscode-ojs/compare/observable-js-v0.4.67...observable-js-v0.4.68) (2026-12-18)
 
 
