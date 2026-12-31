@@ -95,11 +95,11 @@
     "uuid": "14.0.3",
     "vitest": "5.1.2",
     "glob": "15.0.8",
-    "minimatch": "11.0.18"
+    "minimatch": "11.0.25"
   },
   "overrides": {
     "glob": "15.0.8",
-    "minimatch": "11.0.18"
+    "minimatch": "11.0.25"
   },
   "author": {
     "name": "Gordon Smith"
